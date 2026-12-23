@@ -1,0 +1,232 @@
+[
+  {
+    "slug": "chatgpt",
+    "name": "ChatGPT",
+    "vendor": "OpenAI",
+    "categories": ["chat"],
+    "pricing": "freemium",
+    "url": "https://chatgpt.com",
+    "description_ar": "مساعد محادثة عام من OpenAI، فيه نسخة مجانية محدودة وخطط مدفوعة.",
+    "checked": "2026-12-23"
+  },
+  {
+    "slug": "claude",
+    "name": "Claude",
+    "vendor": "Anthropic",
+    "categories": ["chat", "code"],
+    "pricing": "freemium",
+    "url": "https://claude.ai",
+    "description_ar": "مساعد محادثة وكتابة كود من Anthropic، بخطة مجانية محدودة وخطط مدفوعة.",
+    "checked": "2026-12-23"
+  },
+  {
+    "slug": "gemini",
+    "name": "Gemini",
+    "vendor": "Google",
+    "categories": ["chat", "image"],
+    "pricing": "freemium",
+    "url": "https://gemini.google.com",
+    "description_ar": "مساعد Google، بيدعم النص والصورة، وفيه نسخة مجانية.",
+    "checked": "2026-12-23"
+  },
+  {
+    "slug": "grok",
+    "name": "Grok",
+    "vendor": "xAI",
+    "categories": ["chat"],
+    "pricing": "freemium",
+    "url": "https://grok.com",
+    "description_ar": "مساعد محادثة من xAI متوصل بمنصة X، بحدود مجانية وخطط مدفوعة.",
+    "checked": "2026-12-23"
+  },
+  {
+    "slug": "deepseek-chat",
+    "name": "DeepSeek",
+    "vendor": "DeepSeek",
+    "categories": ["chat", "code"],
+    "pricing": "freemium",
+    "url": "https://chat.deepseek.com",
+    "description_ar": "تطبيق محادثة مجاني من DeepSeek، والـAPI بتاعه مدفوع.",
+    "checked": "2026-12-23"
+  },
+  {
+    "slug": "lechat",
+    "name": "Le Chat",
+    "vendor": "Mistral AI",
+    "categories": ["chat"],
+    "pricing": "freemium",
+    "url": "https://chat.mistral.ai",
+    "description_ar": "مساعد محادثة من Mistral AI، بنسخة مجانية وخطط مدفوعة.",
+    "checked": "2026-12-23"
+  },
+  {
+    "slug": "qwen-chat",
+    "name": "Qwen Chat",
+    "vendor": "Alibaba",
+    "categories": ["chat"],
+    "pricing": "free",
+    "url": "https://chat.qwen.ai",
+    "description_ar": "واجهة محادثة مجانية لموديلات Qwen من علي بابا.",
+    "checked": "2026-12-23"
+  },
+  {
+    "slug": "perplexity",
+    "name": "Perplexity",
+    "vendor": "Perplexity AI",
+    "categories": ["chat"],
+    "pricing": "freemium",
+    "url": "https://www.perplexity.ai",
+    "description_ar": "محرك بحث بالذكاء الاصطناعي بيرد بمصادر، بنسخة مجانية ونسخة مدفوعة.",
+    "checked": "2026-12-23"
+  },
+  {
+    "slug": "github-copilot",
+    "name": "GitHub Copilot",
+    "vendor": "GitHub",
+    "categories": ["code"],
+    "pricing": "freemium",
+    "url": "https://github.com/features/copilot",
+    "description_ar": "مساعد كود جوه المحرر من GitHub، بخطة مجانية محدودة وخطط مدفوعة.",
+    "checked": "2026-12-23"
+  },
+  {
+    "slug": "cursor",
+    "name": "Cursor",
+    "vendor": "Anysphere",
+    "categories": ["code"],
+    "pricing": "freemium",
+    "url": "https://cursor.com",
+    "description_ar": "محرر كود مبني حوالين الذكاء الاصطناعي، بخطة مجانية محدودة وخطط مدفوعة.",
+    "checked": "2026-12-23"
+  },
+  {
+    "slug": "midjourney",
+    "name": "Midjourney",
+    "vendor": "Midjourney",
+    "categories": ["image"],
+    "pricing": "paid",
+    "url": "https://www.midjourney.com",
+    "description_ar": "توليد صور فنية، باشتراك مدفوع بس.",
+    "checked": "2026-12-23"
+  },
+  {
+    "slug": "adobe-firefly",
+    "name": "Adobe Firefly",
+    "vendor": "Adobe",
+    "categories": ["image"],
+    "pricing": "freemium",
+    "url": "https://firefly.adobe.com",
+    "description_ar": "توليد وتعديل صور من Adobe، بعدد مرات مجاني شهريًا وخطط مدفوعة.",
+    "checked": "2026-12-23"
+  },
+  {
+    "slug": "leonardo-ai",
+    "name": "Leonardo AI",
+    "vendor": "Leonardo",
+    "categories": ["image"],
+    "pricing": "freemium",
+    "url": "https://leonardo.ai",
+    "description_ar": "توليد صور بأسلوب فني، برصيد مجاني يومي وخطط مدفوعة.",
+    "checked": "2026-12-23"
+  },
+  {
+    "slug": "ideogram",
+    "name": "Ideogram",
+    "vendor": "Ideogram",
+    "categories": ["image"],
+    "pricing": "freemium",
+    "url": "https://ideogram.ai",
+    "description_ar": "توليد صور مكتوب عليها نصوص بشكل واضح، بنسخة مجانية محدودة.",
+    "checked": "2026-12-23"
+  },
+  {
+    "slug": "runway",
+    "name": "Runway",
+    "vendor": "Runway",
+    "categories": ["video"],
+    "pricing": "freemium",
+    "url": "https://runwayml.com",
+    "description_ar": "توليد وتعديل فيديو بالذكاء الاصطناعي، برصيد مجاني محدود وخطط مدفوعة.",
+    "checked": "2026-12-23"
+  },
+  {
+    "slug": "pika",
+    "name": "Pika",
+    "vendor": "Pika Labs",
+    "categories": ["video"],
+    "pricing": "freemium",
+    "url": "https://pika.art",
+    "description_ar": "توليد فيديو قصير من نص أو صورة، بحدود مجانية وخطط مدفوعة.",
+    "checked": "2026-12-23"
+  },
+  {
+    "slug": "luma-dream-machine",
+    "name": "Dream Machine",
+    "vendor": "Luma AI",
+    "categories": ["video"],
+    "pricing": "freemium",
+    "url": "https://lumalabs.ai/dream-machine",
+    "description_ar": "توليد فيديو من نص أو صورة من Luma AI، بحدود مجانية وخطط مدفوعة.",
+    "checked": "2026-12-23"
+  },
+  {
+    "slug": "kling-ai",
+    "name": "Kling AI",
+    "vendor": "Kuaishou",
+    "categories": ["video"],
+    "pricing": "freemium",
+    "url": "https://klingai.com",
+    "description_ar": "توليد فيديو من نص أو صورة، برصيد مجاني محدود وخطط مدفوعة.",
+    "checked": "2026-12-23"
+  },
+  {
+    "slug": "sora",
+    "name": "Sora",
+    "vendor": "OpenAI",
+    "categories": ["video"],
+    "pricing": "paid",
+    "url": "https://sora.com",
+    "description_ar": "توليد فيديو من OpenAI، متاح من خلال خطط OpenAI المدفوعة.",
+    "checked": "2026-12-23"
+  },
+  {
+    "slug": "elevenlabs",
+    "name": "ElevenLabs",
+    "vendor": "ElevenLabs",
+    "categories": ["audio"],
+    "pricing": "freemium",
+    "url": "https://elevenlabs.io",
+    "description_ar": "تحويل نص لصوت طبيعي واستنساخ الأصوات، بحدود مجانية وخطط مدفوعة.",
+    "checked": "2026-12-23"
+  },
+  {
+    "slug": "suno",
+    "name": "Suno",
+    "vendor": "Suno",
+    "categories": ["audio"],
+    "pricing": "freemium",
+    "url": "https://suno.com",
+    "description_ar": "توليد أغاني كاملة بكلمات وغنا، بعدد أغاني مجاني محدود وخطط مدفوعة.",
+    "checked": "2026-12-23"
+  },
+  {
+    "slug": "udio",
+    "name": "Udio",
+    "vendor": "Udio",
+    "categories": ["audio"],
+    "pricing": "freemium",
+    "url": "https://www.udio.com",
+    "description_ar": "توليد موسيقى وأغاني من وصف نصي، بحدود مجانية وخطط مدفوعة.",
+    "checked": "2026-12-23"
+  },
+  {
+    "slug": "heygen",
+    "name": "HeyGen",
+    "vendor": "HeyGen",
+    "categories": ["video", "audio"],
+    "pricing": "freemium",
+    "url": "https://www.heygen.com",
+    "description_ar": "فيديو بأفاتار متكلم من نص، بحدود مجانية وخطط مدفوعة.",
+    "checked": "2026-12-23"
+  }
+]

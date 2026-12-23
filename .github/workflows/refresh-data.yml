@@ -1,0 +1,31 @@
+name: refresh-model-data
+
+on:
+  schedule:
+    - cron: '17 */6 * * *'   # كل ٦ ساعات UTC
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  refresh:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - name: Regenerate data/models.json
+        run: node scripts/build-data.mjs
+      - name: Commit if changed
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "github-actions[bot]@users.noreply.github.com"
+          if [ -n "$(git status --porcelain data/models.json)" ]; then
+            git add data/models.json
+            git commit -m "chore: refresh model data"
+            git push
+          else
+            echo "no change"
+          fi

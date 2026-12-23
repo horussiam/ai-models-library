@@ -1,0 +1,138 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>مكتبة الموديلات — دليل موديلات الذكاء الاصطناعي: مجاني ومدفوع وحسب الاستخدام</title>
+  <meta name="description" content="دليل عربي لموديلات وأدوات الذكاء الاصطناعي المتاحة على الإنترنت: مجاني ولا مدفوع، وكل واحد بيستخدم في إيه — شات، كود، صور، فيديو، صوت، إمبدنجز. بيانات محدَّثة من OpenRouter وHugging Face." />
+  <meta name="theme-color" content="#4f46e5" />
+  <meta property="og:title" content="مكتبة الموديلات" />
+  <meta property="og:description" content="كل الموديلات في مكان واحد: مجاني ولا مدفوع، وحسب الاستخدام." />
+  <meta property="og:type" content="website" />
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%234f46e5'/%3E%3Ccircle cx='32' cy='32' r='11' fill='none' stroke='white' stroke-width='5'/%3E%3Ccircle cx='32' cy='12' r='4' fill='white'/%3E%3Ccircle cx='32' cy='52' r='4' fill='white'/%3E%3C/svg%3E" />
+  <link rel="stylesheet" href="assets/styles.css" />
+</head>
+<body>
+  <header class="hero">
+    <div class="wrap hero-inner">
+      <div class="brand">
+        <span class="mark" aria-hidden="true">
+          <svg viewBox="0 0 64 64" width="34" height="34" role="img">
+            <rect width="64" height="64" rx="14" fill="rgba(255,255,255,.16)" />
+            <circle cx="32" cy="32" r="11" fill="none" stroke="currentColor" stroke-width="5" />
+            <circle cx="32" cy="12" r="4" fill="currentColor" />
+            <circle cx="32" cy="52" r="4" fill="currentColor" />
+          </svg>
+        </span>
+        <div class="brand-text">
+          <h1>مكتبة الموديلات</h1>
+          <p>دليل موديلات الذكاء الاصطناعي — كل الموديلات في مكان واحد: مجاني ولا مدفوع، وكل واحد بيستخدم في إيه.</p>
+        </div>
+      </div>
+      <form class="hero-search" role="search" id="searchForm" autocomplete="off">
+        <svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" d="M11 4a7 7 0 1 1 0 14 7 7 0 0 1 0-14Zm9 16-4.2-4.2"/></svg>
+        <input id="q" type="search" inputmode="search" placeholder="ابحث عن موديل بالاسم أو الشركة… مثال: gemini، qwen، midjourney" aria-label="ابحث عن موديل" />
+        <button id="qClear" class="q-clear" type="button" aria-label="مسح البحث" hidden>×</button>
+      </form>
+      <div class="hero-foot">
+        <div class="stats" id="stats" aria-live="polite"></div>
+        <button class="live" id="live" type="button" aria-pressed="true" title="إيقاف/تشغيل التحديث التلقائي">
+          <span class="live-dot" aria-hidden="true"></span>
+          <span id="liveText">بيتفحص كل دقيقة</span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main class="wrap">
+    <section class="panel" aria-label="بحث وفلترة">
+      <div class="search-row">
+        <label class="select-wrap">
+          <span>الترتيب</span>
+          <select id="sort" aria-label="ترتيب النتائج">
+            <option value="new">الأحدث</option>
+            <option value="ctx">أكبر كونتكست</option>
+            <option value="downloads">الأكثر تحميلًا</option>
+            <option value="name">الاسم أ–ي</option>
+          </select>
+        </label>
+        <button id="reset" class="reset" type="button">مسح الفلاتر</button>
+      </div>
+
+      <div class="fgroup" role="group" aria-label="نوع التسعير" id="statusChips"></div>
+      <div class="fgroup" role="group" aria-label="الاستخدام" id="catChips"></div>
+
+      <div class="selects">
+        <label class="select-wrap">
+          <span>حجم الكونتكست</span>
+          <select id="ctx">
+            <option value="all">الكل</option>
+            <option value="lt8">أقل من 8K</option>
+            <option value="8to32">8K – 32K</option>
+            <option value="32to128">32K – 128K</option>
+            <option value="128to1m">128K – 1M</option>
+            <option value="gt1m">أكبر من 1M</option>
+          </select>
+        </label>
+        <label class="select-wrap">
+          <span>الشركة</span>
+          <select id="provider"><option value="all">كل الشركات</option></select>
+        </label>
+        <label class="select-wrap">
+          <span>المصدر</span>
+          <select id="source">
+            <option value="all">كل المصادر</option>
+            <option value="openrouter">OpenRouter</option>
+            <option value="huggingface">Hugging Face</option>
+            <option value="curated">منسّق</option>
+          </select>
+        </label>
+      </div>
+
+      <p class="meta" id="meta" aria-live="polite"></p>
+    </section>
+
+    <section class="arrivals" id="arrivalsSection" aria-labelledby="arrivalsTitle">
+      <div class="arrivals-head">
+        <div>
+          <h2 id="arrivalsTitle">وصل حديثاً</h2>
+          <p id="arrivalsSub" class="arrivals-sub">موديلات المزوّدين أضافوها في آخر ٣٠ يوم، وأي موديل جديد بنرصده وقت ما تكون الصفحة مفتوحة. بنعرض أحدث ٦ — رتّب بـ«الأحدث» تحت وهتشوف الباقي.</p>
+        </div>
+        <span class="arrivals-count" id="arrivalsCount" hidden></span>
+      </div>
+      <div class="grid arrivals-grid" id="arrivals"></div>
+      <p class="arrivals-empty" id="arrivalsEmpty" hidden>مفيش موديلات جديدة في آخر ٣٠ يوم لحد دلوقتي.</p>
+    </section>
+
+    <h2 class="grid-title">كل الموديلات</h2>
+    <section id="grid" class="grid" aria-label="الموديلات"></section>
+    <p class="empty" id="empty" hidden>مفيش نتائج بالفلاتر دي. جرّب تشيل فلتر أو تغيّر كلمة البحث.</p>
+    <div class="more-wrap"><button id="more" class="more" type="button" hidden>عرض المزيد</button></div>
+
+    <section class="notes">
+      <h2>البيانات دي جاية منين؟</h2>
+      <ul id="notesList">
+        <li>جاري تحميل بيانات المصادر…</li>
+      </ul>
+      <p class="fine">
+        التصنيف حسب الاستخدام مش مكتوب بإيدينا: بنستخرجه من بيانات المزوّد نفسه — نوع المخرجات (نص/صورة/فيديو/صوت)،
+        وpipeline tag بتاع Hugging Face، وكلمات زي «coder» في الاسم أو الوصف. يعني ممكن موديل يطلع في أكتر من تصنيف،
+        وممكن تصنيف ناقص لو المزوّد نفسه مش كاتبه.
+      </p>
+    </section>
+  </main>
+
+  <footer>
+    <div class="wrap foot-inner">
+      <p>أسعار OpenRouter بتتغيّر — الرقم المعروض هو اللي كان وقت آخر تحديث للبيانات.</p>
+      <p class="foot-links">
+        <a href="https://openrouter.ai/models" target="_blank" rel="noopener">OpenRouter</a>
+        <span aria-hidden="true">·</span>
+        <a href="https://huggingface.co/models" target="_blank" rel="noopener">Hugging Face</a>
+      </p>
+    </div>
+  </footer>
+
+  <script src="assets/app.js"></script>
+</body>
+</html>
