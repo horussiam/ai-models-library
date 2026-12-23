@@ -368,7 +368,7 @@ footer { border-top: 1px solid var(--line); padding: 1.4rem 0 2rem; background: 
   .chip { padding: .3rem .62rem; font-size: .8rem; }
   .chip .n { font-size: .72rem; }
   .fgroup { gap: .3rem; }
-  .selects { display: grid; grid-template-columns: 1fr 1fr; gap: .4rem; }
+  .selects { display: grid; grid-template-columns: 1fr; gap: .4rem; }
   .selects > * { min-width: 0; }
   .select-wrap { justify-content: space-between; }
   .select-wrap select { max-width: 100%; width: 100%; min-width: 0; }
