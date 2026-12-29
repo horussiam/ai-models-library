@@ -60,7 +60,7 @@ async function getJSON(url, label) {
   for (let attempt = 1; attempt <= 3; attempt++) {
     try {
       const res = await fetch(url, {
-        headers: { 'user-agent': 'ai-models-directory/1.0 (+github.com/mahrous-siam)' },
+        headers: { 'user-agent': 'ai-models-directory/1.0 (+github.com/horussiam)' },
         signal: AbortSignal.timeout(30000),
       });
       if (!res.ok) throw new Error(`HTTP ${res.status}`);
